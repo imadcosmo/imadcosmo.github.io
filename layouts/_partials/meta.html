@@ -1,0 +1,6 @@
+<p class="meta">
+  {{ .Date.Format "2 January, 2006" }}
+  {{ with .GetTerms "tags" }} | Tags:
+    {{ range . }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> {{ end }}
+  {{ end }}
+</p>

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h2>{{ .Title }}</h2>
+{{ range (where site.RegularPages "Section" "posts").GroupByDate "January 2006" }}
+<h3 id="{{ .Key | anchorize }}">{{ .Key }}</h3>
+<ul class="postlist">
+  {{ range .Pages }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="date">{{ .Date.Format "2 Jan" }}</span></li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ end }}

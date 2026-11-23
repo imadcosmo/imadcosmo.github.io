@@ -1,0 +1,25 @@
+baseURL = 'https://imadcosmo.github.io/'
+languageCode = 'en-us'
+title = 'imadcosmo project'
+
+[params]
+  description = 'Notes, articles and documentations on cosmology and related topics.'
+
+[[menus.main]]
+  name = 'Home'
+  pageRef = '/'
+  weight = 10
+[[menus.main]]
+  name = 'Archive'
+  pageRef = '/archive'
+  weight = 20
+[[menus.main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 30
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['\[', '\]'], ['$$', '$$']]
+    inline = [['\(', '\)'], ['$', '$']]

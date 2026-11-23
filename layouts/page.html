@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article class="post">
+  <h2>{{ .Title }}</h2>
+  {{ if eq .Section "posts" }}{{ partial "meta.html" . }}{{ end }}
+  {{ .Content }}
+</article>
+{{ end }}

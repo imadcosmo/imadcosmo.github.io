@@ -1,0 +1,26 @@
+<section>
+  <h3>Recent posts</h3>
+  <ul>
+    {{ range first 8 (where site.RegularPages "Section" "posts") }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ul>
+</section>
+{{ with site.Taxonomies.tags }}
+<section>
+  <h3>Tags</h3>
+  <ul>
+    {{ range .Alphabetical }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> ({{ .Count }})</li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+<section>
+  <h3>Archives</h3>
+  <ul>
+    {{ range (where site.RegularPages "Section" "posts").GroupByDate "January 2006" }}
+    <li><a href="{{ "archive/" | relURL }}#{{ .Key | anchorize }}">{{ .Key }}</a> ({{ len .Pages }})</li>
+    {{ end }}
+  </ul>
+</section>

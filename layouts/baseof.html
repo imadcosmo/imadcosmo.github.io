@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  {{ partial "math.html" . }}
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <h1 class="site-title"><a href="{{ "/" | relURL }}">{{ site.Title }}</a></h1>
+    <p class="site-desc">{{ site.Params.description }}</p>
+    <nav>
+      {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+    </nav>
+  </header>
+  <div class="columns">
+    <aside class="sidebar">{{ partial "sidebar.html" . }}</aside>
+    <main class="content">{{ block "main" . }}{{ end }}</main>
+  </div>
+  <footer>© {{ now.Year }} {{ site.Title }}</footer>
+</div>
+</body>
+</html>
