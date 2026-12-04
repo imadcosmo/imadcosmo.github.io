@@ -1,11 +1,11 @@
 ---
-title: "Scale factor evolution in radiation-dominated universe"
+title: 'Why is $a \propto t^{1/2}$'
 date: 2026-12-04
 tags: ["cosmology", "derivation"]
 ---
-**Series** : Why is it like that?
+**Alternative Title** : Scale factor evolution in radiation-dominated universe
 
-**Context** : Why is $a \propto t^{1/2}$?
+**Series** : Why is it like that?
 
 Consider Friedmann equation :
 $$\left(\frac{\dot{a}}{a}\right)^2=H_0^2\left(\frac{\Omega_{r,0}}{a^4}+\frac{\Omega_{m,0}}{a^3}+\frac{\Omega_{curv}}{a^2}+\frac{\Omega_{\Lambda,0}}{a^0}\right).$$

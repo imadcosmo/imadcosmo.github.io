@@ -40,3 +40,9 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem;
   .columns { flex-direction: column; }
   .sidebar { flex-basis: auto; }
 }
+
+/* make the first column fit its text on one line */
+th:first-child, td:first-child { white-space: nowrap; }
+
+/* header row not bold */
+th { font-weight: normal; }

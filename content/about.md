@@ -1,4 +1,10 @@
 ---
 title: "About"
 ---
-Write a short introduction about yourself here.
+MSc student in *Astronomy and Cosmology* track.
+muhammad@strw.leidenuniv.nl
+
+| 2026 - Now | **Leiden University** |
+|:---|:---|
+| 2021 - 2025 | **Institut Teknologi Bandung** |
+|             | Thesis title : *The Study of Circumgalactic Medium Using Gravitationally Lensed Quasar System with Integral Field Spectroscopy Data of MUSE Instrument* |
