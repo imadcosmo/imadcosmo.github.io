@@ -1,8 +1,9 @@
 ---
 title: "About"
 ---
-MSc student in *Astronomy and Cosmology* track.
-muhammad@strw.leidenuniv.nl
+Islam Muhammad. muhammad@strw.leidenuniv.nl
+
+MSc student in *Astronomy and Cosmology* track
 
 | 2026 - Now | **Leiden University** |
 |:---|:---|

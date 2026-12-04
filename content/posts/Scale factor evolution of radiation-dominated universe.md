@@ -1,9 +1,10 @@
 ---
-title: 'Why is $a \propto t^{1/2}$'
+title: 'Why is $a \propto t^{1/2}$?'
+plain_title: "Why is a propotional to t^(1/2)?"
 date: 2026-12-04
 tags: ["cosmology", "derivation"]
 ---
-**Alternative Title** : Scale factor evolution in radiation-dominated universe
+**Alternative Title** : Scale factor evolution of radiation-dominated universe
 
 **Series** : Why is it like that?
 
@@ -27,6 +28,7 @@ Next is to integrate, $$\begin{align*}
 \end{align*}$$ The scale factor of present universe is set as 1, that
 makes $$\begin{align*}
     a_0 = 1 &= \sqrt{2H_0t_0} \\
+    1 &= 2H_0t_0 \\
     \frac{1}{t_0} &= 2 H_0 \, . \tag{2}
 \end{align*}$$
 

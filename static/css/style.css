@@ -1,17 +1,14 @@
 :root { --accent: #0a6e82; --muted: #777; --rule: #ddd; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #fff; color: #111;
-  font: 14px/1.55 Verdana, "DejaVu Sans", sans-serif; }
+  font: 13px/1.35 Verdana, "DejaVu Sans", sans-serif; }
 .wrap { max-width: 900px; margin: 0 auto; padding: 1rem 1.2rem; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-.site-title { font: normal 2rem Georgia, "Times New Roman", serif; margin: 0; }
-.site-title a { color: #111; }
-.site-desc { font: italic 1.05rem Georgia, serif; color: #aaa; margin: .3rem 0 1rem; }
-nav { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-  padding: .5rem 0; }
+nav { display: inline-block; border-bottom: 1px solid #111; padding: .4rem 0; margin-top: .6rem; }
 nav a { margin-right: 1.2rem; }
+nav a:last-child { margin-right: 0; }
 
 .columns { display: flex; gap: 2rem; margin-top: 1.5rem; }
 .sidebar { flex: 0 0 220px; font-size: .9rem; }
@@ -46,3 +43,5 @@ th:first-child, td:first-child { white-space: nowrap; }
 
 /* header row not bold */
 th { font-weight: normal; }
+
+.banner img { display: block; width: 100%; height: 140px; object-fit: cover;border: 1px solid #111; }
