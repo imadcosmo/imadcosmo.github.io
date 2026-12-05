@@ -11,7 +11,7 @@ universe
 
 Consider Friedmann equation :
 $$\left(\frac{\dot{a}}{a}\right)^2=H_0^2\left(\frac{\Omega_{r,0}}{a^4}+\frac{\Omega_{m,0}}{a^3}+\frac{\Omega_{curv}}{a^2}+\frac{\Omega_{\Lambda,0}}{a^0}\right).$$
-If the universe contains matter only, the equation simplify as
+If the universe contains matter only (what usually called Einstein-de Sitter universe), the equation simplify as
 $$\left(\frac{\dot{a}}{a}\right)^2=H_0^2\left(\frac{\Omega_{m,0}}{a^3}\right).$$
 With $\Omega_{m,0}=1$, $$\begin{align*}
     \frac{\dot{a}^2}{a^2} &= H_0^2 \frac{1}{a^3}\\
@@ -24,7 +24,7 @@ With $\Omega_{m,0}=1$, $$\begin{align*}
 After integrating both sides, $$\begin{align*}
     \int \sqrt{a} \, da &= \int H_0 \, dt \\
     \frac{2}{3}a^{3/2} &= H_0 t \\
-    a^{3/2} &= \frac{2}{3} H_0 t \\
+    a^{3/2} &= \frac{3}{2} H_0 t \\
     a &= \left(\frac{3}{2} H_0 t\right)^{2/3}. \tag{1}
 \end{align*}$$
 
