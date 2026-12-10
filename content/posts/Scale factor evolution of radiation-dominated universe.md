@@ -6,7 +6,7 @@ tags: ["cosmology", "derivation"]
 ---
 **Alternative Title** : Scale factor evolution of radiation-dominated universe
 
-**Series** : Why is it like that?
+**Series** : [Why is it like that?](https://imadcosmo.github.io/posts/why-is-it-like-that/)
 
 Consider Friedmann equation :
 $$\left(\frac{\dot{a}}{a}\right)^2=H_0^2\left(\frac{\Omega_{r,0}}{a^4}+\frac{\Omega_{m,0}}{a^3}+\frac{\Omega_{curv}}{a^2}+\frac{\Omega_{\Lambda,0}}{a^0}\right).$$
