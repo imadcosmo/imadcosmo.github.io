@@ -2,7 +2,7 @@
 title: 'Why is $a \propto t^{2/3}$?'
 plain_title: "Why is a propotional to t^(2/3)?"
 date: 2026-12-05
-tags: ["cosmology", "derivation"]
+tags: ["cosmology", "derivation", "[why]"]
 ---
 **Alternative Title** : Scale factor evolution of matter-dominated
 universe

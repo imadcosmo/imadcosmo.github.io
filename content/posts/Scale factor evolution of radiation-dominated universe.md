@@ -2,7 +2,7 @@
 title: 'Why is $a \propto t^{1/2}$?'
 plain_title: "Why is a propotional to t^(1/2)?"
 date: 2026-12-04
-tags: ["cosmology", "derivation"]
+tags: ["cosmology", "derivation", "[why]"]
 ---
 **Alternative Title** : Scale factor evolution of radiation-dominated universe
 

@@ -2,7 +2,7 @@
 title: 'Why is $a = (1+z)^{-1}$?'
 plain_title: "Why is a equals to 1 over 1+z?"
 date: 2026-12-10
-tags: ["cosmology", "derivation"]
+tags: ["cosmology", "derivation", "[why]"]
 ---
 **Alternative Title** : Relation between scale factor and redshift
 
