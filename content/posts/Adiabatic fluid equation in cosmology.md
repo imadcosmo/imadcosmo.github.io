@@ -8,8 +8,8 @@ tags: ["cosmology", "derivation", "[why]"]
 **Series** : [Why is it like that?](https://imadcosmo.github.io/posts/why-is-it-like-that/)
 
 We begin with one form of the first law of thermodynamics equation which
-relates the change in energy with volume of a system,
-$$dQ = dE + P \, dV.$$ If the expanding universe is our whole system, by
+relates the change in internal energy and volume of a system,
+$$dQ = dE + P \, dV \,,$$ with $dQ$ is the rate of change of the systems' total energy. If the expanding universe is our whole system, by
 energy conservation we can safely assume adiabatic case, $dQ = 0$,
 $$\begin{align*}
     0 &= dE + P \, dV \\
